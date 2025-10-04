@@ -1,0 +1,163 @@
+/**
+* @name Earthy
+* @author Gambie
+* @description Stay earthy while talking to your friends
+* @version 1.0
+*/
+
+/* ═══════『 Stolen CSS stuff 』═══════ */
+@import "https://comfy-themes.github.io/Discord/betterdiscord/main.css";
+/* ═══════『 No scrollbars 』- Comment the line below if you want the scrollbar back */
+@import "https://comfy-themes.github.io/Discord/betterdiscord/no-scrollbar.css";
+/* ═══════『 Better SpotifyControls seek bar 』- Comment the line below if you don't want this spotify bar */
+@import "https://comfy-themes.github.io/Discord/betterdiscord/better-spotify.css";
+/* ═══════『 Vencord Spotify Plugin 』- Comment the line below if you don't want this spotify bar FOR VENCORD */
+@import "https://comfy-themes.github.io/Discord/betterdiscord/vencord-spotify.css";
+
+/* ═══════『 Font Link for Import 』═══════ */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Nunito+Sans:wght@400;600&family=Cormorant+Garamond:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  /* 
+  ═══════『 Fonts 』═══════
+  */
+  --font-primary: "Merriweather", serif !important;
+  --font-display: "Merriweather", serif !important;
+  --font-headline: "Merriweather", serif !important;
+
+  /* 
+  ═══════『 Random Stuff 』═══════
+  */
+  /* Spacing - Default value : 8px */
+  --user-buttons-spacing: 8px;
+  
+  /* Avatars - Default value : 5px */
+  --avatar-radius: 5px;
+
+  /* Status - Default value : 3px */
+  --status-radius: 3px;
+
+  /* Servers - Default value : 8px */
+  --server-radius: 8px;
+
+  /* Change the value to "100%" if you want the default one */
+  --colored-emoji: grayscale(0%);
+
+  /* Role circle - Default value : 5px */
+  --role-circle: 5px;
+
+  /* Set it to "block" if you still want it */
+  --discord-logo: none;
+
+  /* 
+  ═══════『 Backgrounds 』═══════
+  */
+  /* --- Core accents you see in buttons, pills, highlights --- */
+  --chat-buttons:            #6b8f71;  /* earthy green */
+  --mention-color:           #8c4a3a;  /* red-brown (server/channel badge) */
+  --unread-color:            #6b8f71;  /* green for unread accent */
+
+  /* Mention colors in chat (pill + bg) */
+  --mention-color-bar:       #8c4a3a;
+  --mention-color-background:#8c4a3a1f; /* ~12% alpha */
+  --mention-color-hover:     #8c4a3a26; /* ~15% alpha */
+
+  /* Spotify accent (optional) */
+  --spotify-color:           #6b8f71;
+
+  /* Status dots (earthy takes) */
+  --online:                  #6b8f71;
+  --iddle:                   #d9a441;  /* warm amber */
+  --dnd:                     #8c4a3a;  /* red-brown */
+  --offline:                 #7a7a76;  /* stone grey */
+  --streaming:               #5b6a8d;  /* muted indigo */
+
+  /* Waves in user popouts */
+  --playing:                 #6b8f71;
+  --listening:               #6b8f71;
+
+  /* Links in text */
+  --text-link: #6b8f71;
+}
+
+/*
+═══════『 Dark Theme 』═══════
+*/
+.theme-dark {
+  /* Backgrounds */
+  --background-primary:            #1a1a1a; /* charcoal */
+  --background-secondary:          #242424;
+  --background-secondary-alt:      #2a2a2a;
+  --background-tertiary:           #2f2f2f;
+  --background-accent:             #6b8f71; /* accent stripe/selection */
+  --background-floating:           #2a2a2a;
+  --background-mobile-primary:     #1a1a1a;
+  --background-mobile-secondary:   #242424;
+  --channeltextarea-background:    #242424;
+  --background-message-hover:      transparent;
+
+  /* Modifiers / selections (subtle light-on-dark) */
+  --background-modifier-hover:     rgba(245,243,231,0.04); /* off-white 4% */
+  --background-modifier-active:    rgba(245,243,231,0.06);
+  --background-modifier-selected:  rgba(245,243,231,0.08);
+
+  /* Text */
+  --header-primary:                #f5f3e7; /* off-white */
+  --header-secondary:              #dcdacb; /* softer cream */
+  --text-normal:                   #f5f3e7;
+  --text-muted:                    #b8b6ad;
+
+  /* Scrollbars */
+  --scrollbar-auto-thumb:          rgba(245,243,231,0.25);
+  --scrollbar-auto-track:          transparent;
+  --scrollbar-thin-thumb:          rgba(245,243,231,0.20);
+
+  /* Cards, inputs, popouts */
+  --activity-card-background:      #2a2a2a;
+  --input-background:              #242424;
+  --modal-background:              #1f1f1f;
+
+  /* Legacy bits from Comfy */
+  --deprecated-card-bg:            rgba(20,20,20,0.40);
+  --deprecated-quickswitcher-input-background: #1f1f1f;
+
+  /* Shadows (keep subtle so it feels natural) */
+  --elevation-low:                 0 2px 8px rgba(0,0,0,0.35);
+}
+
+/* Headings / Channel names */
+h1, h2, h3, .title-29uC1r, .name-3_Dsmg {
+  font-family: "Merriweather", serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  color: var(--header-primary) !important;
+}
+/* Main chat messages */
+.messageContent-2t3eCI, .markup-eYLPri {
+  font-family: "Merriweather", serif !important;
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+  color: var(--text-normal) !important;
+}
+/* Muted text (timestamps, side labels) */
+.timestamp-3ZCmNB, .subtext-2HDqJ7 {
+  font-family: "Merriweather", serif !important;
+  font-style: italic !important;
+  color: var(--text-muted) !important;
+}
+/* Code blocks + inline code */
+code, .markup-eYLPri code {
+  font-family: "JetBrains Mono", monospace !important;
+  font-size: 13px !important;
+  background-color: var(--background-secondary) !important;
+  padding: 2px 4px !important;
+  border-radius: 4px !important;
+  color: #CCE3D4 !important; /* soft green for code */
+}
+
+
+/* ═══════『 Tiny fixes for mention/new-message bars 』═══════ */
+.newMessagesBar-1hF-9G,
+.isUnread-3Lojb-::before { background-color: #6b8f71 !important; }
+.mentioned-3j_6Y6,
+.mentioned_fa6fd2 { background-color: rgba(140,74,58,0.15) !important; }
